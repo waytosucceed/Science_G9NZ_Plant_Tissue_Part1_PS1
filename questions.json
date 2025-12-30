@@ -1,0 +1,60 @@
+{
+  "heading": "G9NZ_Plant Tissue (Part-I)",
+  "topics": [
+    {
+      "heading": "Plant Tissue (Part-I)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Differentiate between parenchyma, collenchyma and sclerenchyma.",
+          "type": "table",
+          "table": {
+            "columns": ["Parenchyma", "Collenchyma", "Sclerenchyma"],
+            "rows": [
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""],
+              ["", "", ""]
+            ]
+          },
+          "answer": [
+            ["Made up of living cells with thin cell walls.", "Made up of living cells with unevenly thickened cell walls at the corners.", "Made up of dead cells with thick, lignified cell walls."],
+            ["It has large intercellular spaces.", "It has very little or no intercellular spaces.", "It has no intercellular spaces."],
+            ["It provides storage for food and water.", "It provides flexibility and mechanical support to young stems and leaf stalks.", "It provides strength and rigidity to mature plant parts."],
+            ["Found in leaves, roots, and stems etc.", "Found in leaf stalks and young stems.", "Found in hard parts like shells of nuts and husk of coconut."]
+          ]
+        },
+        {
+          "questionNo": 2,
+          "question": "Differentiate between yellow and blue flame of the Bunsen burner.",
+          "type": "table",
+          "table": {
+            "columns": ["Yellow Flame", "Blue Flame"],
+            "rows": [
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""],
+              ["", ""]
+            ]
+          },
+          "answer": [
+            ["It is produced when the air holes are closed.", "It is produced when the air holes are open."],
+            ["The flame is yellow and bright.", "The flame is blue and non-luminous."],
+            ["It is cooler in temperature and gives less heat.", "It is hotter in temperature and gives more heat."],
+            ["It produces black soot when it burns, which makes the flame smoky.", "It does not produce black soot when it burns, and the flame burns cleanly without smoke."],
+            ["It burns with an unsteady and flickering flame.", "It burns with a steady and clean flame."],
+            ["It is not suitable for laboratory heating.", "It is suitable for laboratory heating."]
+          ]
+        },
+        {
+          "questionNo": 3,
+          "question": "What is meristematic tissue? Describe its classification based on position into apical meristem, intercalary meristem, and lateral meristem.",
+          "text_area": "",
+          "answer": ["<b>Meristematic tissue:</b> “It is made up of actively dividing cells that are responsible for the growth in plants”. It is classified into three types on the basis of their position in the plant:<br><b>Apical meristem:</b> It is present at the growing tips of stems and roots in plants. The cells of the apical meristem divide rapidly and help in the increase of the length of the plant. This type of growth is known as primary growth. “The apical meristem also gives rise to the marginal meristem, which helps in the growth of leaf margins. This process is known as the primary growth or expansion of leaves.”<br><b>Intercalary meristem:</b> It is present at the base of leaves and internodes. This type of meristem also helps in the primary growth of parts of the plant, such as leaves and internodes. It mainly helps in the elongation of the stem. The intercalary meristem is mostly active in grasses. Because of this, grasses can regrow quickly after being cut. This happens because, even when the apical part of the grass is removed, the intercalary meristem remains active and continues to help in growth.<br><b>Lateral meristem:</b> It is present along the sides of roots and stems. The cells of the lateral meristem are responsible for the increase in the thickness (girth) of the plant body. This type of growth is known as secondary growth in plants."]
+        }
+      ]
+    }
+  ]
+}
